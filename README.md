@@ -14,4 +14,4 @@ I'm currently looking for a one-month internship to learn from real projects.
 | Web | PHP, MySQL, HTML, CSS |
 | Programming | Python, C |
 | Desktop | customtkinter |
-| Tools | XAMPP, Git, GitHub |
+| Tools | XAMPP, Git, GitHub , VS Code|
