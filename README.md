@@ -21,7 +21,7 @@ I'm currently looking for a one-month internship to learn from real projects.
 | Project | Description | Tech |
 |---|---|---|
 | [Laptop Shop](https://github.com/mezianibilal123-sudo/laptop-shop) | E-commerce website with user and admin dashboards | PHP (OOP), MySQL, HTML, CSS |
-| [NextGen Academy](https://github.com/mezianibilal123-sudo/nextgen-academy) | Static website for an academy (front-end only, one of my first projects) | HTML, CSS |
+| [NextGen Academy](https://github.com/mezianibilal123-sudo/nex-gen.git) | Static website for an academy (front-end only, one of my first projects) | HTML, CSS |
 | [Gestion Commerciale](https://github.com/mezianibilal123-sudo/gestion-commerciale) | Desktop app to manage products, stock, orders and invoices | Python, customtkinter, MySQL |
 
 ## Contact
