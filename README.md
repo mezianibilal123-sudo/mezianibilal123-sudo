@@ -27,4 +27,4 @@ I'm currently looking for a one-month internship to learn from real projects.
 ## Contact
 
 - Email: mezianibilal123@gmail.com
-- LinkedIn: [Bilal Meziani](https://www.linkedin.com/in/bilal-meziani-1b08)
+- LinkedIn: [Bilal Meziani](https://www.linkedin.com/in/bilal-meziani-dev)
